@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Rehan Fazal 👋
 
-<!--
-**rehanfazal786/rehanfazal786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (AI & ML) Student
 
-Here are some ideas to get you started:
+💻 Interested in Artificial Intelligence and Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning Python, Java, DSA, and AI/ML
+
+🚀 Passionate about coding and building new projects
+
+📚 Always learning and improving my skills
+
+---
+
+### Skills
+- Python
+- C
+- Java
+- HTML & CSS
+- AI & Machine Learning
+
+---
+
+**Learning, Coding, and Growing Every Day!** 😊
